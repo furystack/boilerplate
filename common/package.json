@@ -25,11 +25,11 @@
     "create-schemas": "node ./dist/bin/create-schemas.js"
   },
   "devDependencies": {
-    "@types/node": "^26.6.1",
-    "ts-json-schema-generator": "^2.9.0",
-    "vitest": "^5.0.1"
+    "@types/node": "^26.6.12",
+    "ts-json-schema-generator": "^3.0.0",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@furystack/rest": "^10.0.4"
+    "@furystack/rest": "^10.0.6"
   }
 }
